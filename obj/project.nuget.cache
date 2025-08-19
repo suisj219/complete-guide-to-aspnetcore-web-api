@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "REy80bPVEGc=",
+  "success": true,
+  "projectFilePath": "D:\\S_ALL\\C#\\helloapp(webapi)\\helloappapi\\helloappapi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

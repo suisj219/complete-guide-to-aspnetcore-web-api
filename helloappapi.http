@@ -1,0 +1,6 @@
+@helloappapi_HostAddress = http://localhost:5223
+
+GET {{helloappapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
